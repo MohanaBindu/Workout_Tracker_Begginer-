@@ -1,0 +1,10 @@
+{
+  "highest": {
+    "weight": 200.0,
+    "unit": "lbs"
+  },
+  "second": {
+    "weight": 180.0,
+    "unit": "lbs"
+  }
+}
